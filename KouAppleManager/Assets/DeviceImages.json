@@ -1,0 +1,1381 @@
+[
+    {
+        "Name":  "iPhone Duo",
+        "ProductTypes":  [
+                             "iPhone19,4"
+                         ],
+        "File":  "iPhone-iphone-duo-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-duo/iphone-duo-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/148588",
+        "SHA256":  "9A6FBCC87587BC2FB62980FED71E0B8B9742FC4EC3BDC0A13A46AC4E712B5D2D",
+        "Bytes":  933274
+    },
+    {
+        "Name":  "iPhone 18 Pro Max",
+        "ProductTypes":  [
+                             "iPhone19,3",
+                             "iPhone19,7"
+                         ],
+        "File":  "iPhone-iphone-18-pro-max-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-18-pro-max-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/en-us/148591",
+        "SHA256":  "B4E1CB5A51847761FB79A6671F6C8EE12BB8704B6614ACEE039908D5E06C00E8",
+        "Bytes":  908051
+    },
+    {
+        "Name":  "iPhone 18 Pro",
+        "ProductTypes":  [
+                             "iPhone19,2"
+                         ],
+        "File":  "iPhone-iphone-18-pro-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-18-pro-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/en-us/148590",
+        "SHA256":  "A447C5E74ABD6D244CC84D46FB5FA4935D932ACE2627B72448D5F35CACD5B93E",
+        "Bytes":  844095
+    },
+    {
+        "Name":  "iPhone 17e",
+        "ProductTypes":  [
+                             "iPhone18,5"
+                         ],
+        "File":  "iPhone-iphone-17e-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17e/iphone-17e-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/126470",
+        "SHA256":  "8B6FB3200C0EBC290161FE69D1B72A594E915CD281B7F6F994B2D0452C0CE1AC",
+        "Bytes":  258571
+    },
+    {
+        "Name":  "iPhone 17 Pro Max",
+        "ProductTypes":  [
+                             "iPhone18,2"
+                         ],
+        "File":  "iPhone-iphone-17-pro-max-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-max-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/125091",
+        "SHA256":  "FEAFFD90D5ED9AAADDC093F1356A68F8EE5199EF0F428D6ECC63D793CB9D602B",
+        "Bytes":  453536
+    },
+    {
+        "Name":  "iPhone 17 Pro",
+        "ProductTypes":  [
+                             "iPhone18,1"
+                         ],
+        "File":  "iPhone-iphone-17-pro-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-pro-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/125090",
+        "SHA256":  "BDDAA4243446641F17FB77E5961B63598632E54F531E0C126B7CE8C166C0CF4C",
+        "Bytes":  383699
+    },
+    {
+        "Name":  "iPhone 17",
+        "ProductTypes":  [
+                             "iPhone18,3"
+                         ],
+        "File":  "iPhone-iphone-17-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-17-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/125089",
+        "SHA256":  "781CAB3829CF48BA6C5414B8FE705A5CE27542FE30376BB82DE67709779D48FB",
+        "Bytes":  388371
+    },
+    {
+        "Name":  "iPhone Air",
+        "ProductTypes":  [
+                             "iPhone18,4"
+                         ],
+        "File":  "iPhone-iphone-air-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-air-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/125092",
+        "SHA256":  "2A4F2B0474FCDE404A082DA827970D3AAE0D9368B7683610FAB4E49A9D564733",
+        "Bytes":  240443
+    },
+    {
+        "Name":  "iPhone 16e",
+        "ProductTypes":  [
+                             "iPhone17,5"
+                         ],
+        "File":  "iPhone-iphone-16e-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16e/iphone-16e-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/122208",
+        "SHA256":  "632B9158C4491ACDAB9BA88F20FABD48A8E08EDD45BF38A9C23CF76F8F7FF8D9",
+        "Bytes":  239721
+    },
+    {
+        "Name":  "iPhone 16 Pro Max",
+        "ProductTypes":  [
+                             "iPhone17,2"
+                         ],
+        "File":  "iPhone-iphone-16-pro-max-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-pro-max-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/121032",
+        "SHA256":  "0C178501AF4A8640E409593154EDFE49378B3096B75073B4C11E54BCD1E362A5",
+        "Bytes":  633980
+    },
+    {
+        "Name":  "iPhone 16 Pro",
+        "ProductTypes":  [
+                             "iPhone17,1"
+                         ],
+        "File":  "iPhone-iphone-16-pro-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-pro-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/121031",
+        "SHA256":  "88D15ADF63C09D41A0B29BE563941BBABCCBFCF3F09A80ED06A9A9AC1469DE06",
+        "Bytes":  615465
+    },
+    {
+        "Name":  "iPhone 16 Plus",
+        "ProductTypes":  [
+                             "iPhone17,4"
+                         ],
+        "File":  "iPhone-iphone-16-plus-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-plus-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/121030",
+        "SHA256":  "D7AAF8608AF76AC82622A1577239D93682767AC8189312DEBDD1A470E35704C8",
+        "Bytes":  819956
+    },
+    {
+        "Name":  "iPhone 16",
+        "ProductTypes":  [
+                             "iPhone17,3"
+                         ],
+        "File":  "iPhone-iphone-16-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-16-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/121029",
+        "SHA256":  "5A9BD8DC9B8BE344305533504B1DDCA10F029E8FF34950F465748BCFA640119A",
+        "Bytes":  775647
+    },
+    {
+        "Name":  "iPhone 15 Pro Max",
+        "ProductTypes":  [
+                             "iPhone16,2"
+                         ],
+        "File":  "iPhone-fall-2023-iphone-colors-iphone-15-pro-max.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro-max.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP904?locale=zh_CN",
+        "SHA256":  "22ED10C6986C2C529DF0A3D7428D3D5248A9F9760BD7BCA13AD590362FD433A6",
+        "Bytes":  403237
+    },
+    {
+        "Name":  "iPhone 15 Pro",
+        "ProductTypes":  [
+                             "iPhone16,1"
+                         ],
+        "File":  "iPhone-fall-2023-iphone-colors-iphone-15-pro.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-pro.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP903?locale=zh_CN",
+        "SHA256":  "E91C699FC07E1AD330F7857BEB030DF4530E1064E379551588501578447B3465",
+        "Bytes":  377423
+    },
+    {
+        "Name":  "iPhone 15 Plus",
+        "ProductTypes":  [
+                             "iPhone15,5"
+                         ],
+        "File":  "iPhone-fall-2023-iphone-colors-iphone-15-plus.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15-plus.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP902?locale=zh_CN",
+        "SHA256":  "C6876C9136398ACD001D129ABE803F534B690EDFCED3B7C09B6B973324E4DE94",
+        "Bytes":  367580
+    },
+    {
+        "Name":  "iPhone 15",
+        "ProductTypes":  [
+                             "iPhone15,4"
+                         ],
+        "File":  "iPhone-fall-2023-iphone-colors-iphone-15.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/fall-2023-iphone-colors-iphone-15.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP901?locale=zh_CN",
+        "SHA256":  "57742189FD91B8F61BFDEFDAD8F7692787CD9DF55371D837195D0774444DBE5E",
+        "Bytes":  338934
+    },
+    {
+        "Name":  "iPhone 14 Pro Max",
+        "ProductTypes":  [
+                             "iPhone15,3"
+                         ],
+        "File":  "iPhone-iphone-14-pro-max-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-max-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP876?locale=zh_CN",
+        "SHA256":  "8D397286A0269672DBC302C66FCE3CAEE1F29EE300D7C265EB9428DD90A9B7A8",
+        "Bytes":  629984
+    },
+    {
+        "Name":  "iPhone 14 Pro",
+        "ProductTypes":  [
+                             "iPhone15,2"
+                         ],
+        "File":  "iPhone-iphone-14-pro-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-pro-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP875?locale=zh_CN",
+        "SHA256":  "0F00A4CB89635D6D97437264979B51BA80CD3EEB727E97FF9FE1037660D42B9E",
+        "Bytes":  603628
+    },
+    {
+        "Name":  "iPhone 14 Plus",
+        "ProductTypes":  [
+                             "iPhone14,8"
+                         ],
+        "File":  "iPhone-iphone-14-plus-colors-spring-2023.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-plus-colors-spring-2023.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP874?locale=zh_CN",
+        "SHA256":  "7C91B723B6D73E38C7467BB68AC9F79DE3CB895B40DF6B172618879AE6979C2C",
+        "Bytes":  692361
+    },
+    {
+        "Name":  "iPhone 14",
+        "ProductTypes":  [
+                             "iPhone14,7"
+                         ],
+        "File":  "iPhone-iphone-14-colors-spring-2023.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-14-colors-spring-2023.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP873?locale=zh_CN",
+        "SHA256":  "A73B1F8A13F9FF9B3BC066896F745E16D9EC5C4EE6C77E3B58EA98AB9E96B6EF",
+        "Bytes":  342597
+    },
+    {
+        "Name":  "iPhone SE（第 3 代）",
+        "ProductTypes":  [
+                             "iPhone14,6"
+                         ],
+        "File":  "iPhone-iphone-se-3rd-gen-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se-3rd-gen-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP867?locale=zh_CN",
+        "SHA256":  "D5114FB70FFF1AC8781564C3CE78394084D2255179784B85C5EFA278771F2891",
+        "Bytes":  175734
+    },
+    {
+        "Name":  "iPhone 13 Pro Max",
+        "ProductTypes":  [
+                             "iPhone14,3"
+                         ],
+        "File":  "iPhone-2022-spring-iphone13-pro-max-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-max-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP848?locale=zh_CN",
+        "SHA256":  "26C5D61D34F2E48566E6446EB9D12682EEECA2E658D0574480B3E3631A868B96",
+        "Bytes":  323842
+    },
+    {
+        "Name":  "iPhone 13 Pro",
+        "ProductTypes":  [
+                             "iPhone14,2"
+                         ],
+        "File":  "iPhone-2022-spring-iphone13-pro-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-pro-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP852?locale=zh_CN",
+        "SHA256":  "DCF2510A9E611BEE84BD16917AB56B6066393852E46D230C340D75025EBCCDF6",
+        "Bytes":  304329
+    },
+    {
+        "Name":  "iPhone 13",
+        "ProductTypes":  [
+                             "iPhone14,5"
+                         ],
+        "File":  "iPhone-2022-spring-iphone13-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-spring-iphone13-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP851?locale=zh_CN",
+        "SHA256":  "5769035BF5E83C2342E13AE71B5D1A7CF04288FC6FF8F1BEFDB34E46C9C2FF7C",
+        "Bytes":  238778
+    },
+    {
+        "Name":  "iPhone 13 mini",
+        "ProductTypes":  [
+                             "iPhone14,4"
+                         ],
+        "File":  "iPhone-2022-iphone13-mini-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2022-iphone13-mini-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP847?locale=zh_CN",
+        "SHA256":  "980D1E1D8DB13AE6D5644E13211C08F1E7A03745622C3EFE797B18A29D724AF9",
+        "Bytes":  230751
+    },
+    {
+        "Name":  "iPhone 12 Pro Max",
+        "ProductTypes":  [
+                             "iPhone13,4"
+                         ],
+        "File":  "iPhone-iphone12-pro-max-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-12-pro-max/iphone12-pro-max-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP832?locale=zh_CN",
+        "SHA256":  "62930059DF4361650F82DD2831F8ABA42A8566E2488250B858E22ECB96EAEA0A",
+        "Bytes":  158433
+    },
+    {
+        "Name":  "iPhone 12 Pro",
+        "ProductTypes":  [
+                             "iPhone13,3"
+                         ],
+        "File":  "iPhone-iphone12-pro-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-12-pro/iphone12-pro-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP831?locale=zh_CN",
+        "SHA256":  "DF5A109197702DD12B29CC18D031F9292B748CA4A472751ABA019C41C4964635",
+        "Bytes":  158652
+    },
+    {
+        "Name":  "iPhone 12",
+        "ProductTypes":  [
+                             "iPhone13,2"
+                         ],
+        "File":  "iPhone-2021-iphone12-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2021-iphone12-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP830?locale=zh_CN",
+        "SHA256":  "B20589FA15261DB160F33AE685F882B8F2C2F4BC74F3B7CFEEA828C8D8C169D8",
+        "Bytes":  258693
+    },
+    {
+        "Name":  "iPhone 12 mini",
+        "ProductTypes":  [
+                             "iPhone13,1"
+                         ],
+        "File":  "iPhone-2021-iphone12-mini-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/2021-iphone12-mini-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP829?locale=zh_CN",
+        "SHA256":  "80DE743AE2181F795357AA64F697ECA9E187F5464BA29ABFD31DAD12B96C37EF",
+        "Bytes":  231221
+    },
+    {
+        "Name":  "iPhone SE（第 2 代）",
+        "ProductTypes":  [
+                             "iPhone12,8"
+                         ],
+        "File":  "iPhone-iphone-se-2nd-gen-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se/iphone-se-2nd-gen-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP820?locale=zh_CN",
+        "SHA256":  "A9556C39FE77E976D21C52E2E7F6293064604A610668333C32CF8170551A0D2A",
+        "Bytes":  76301
+    },
+    {
+        "Name":  "iPhone 11 Pro",
+        "ProductTypes":  [
+                             "iPhone12,3"
+                         ],
+        "File":  "iPhone-identify-iphone-11pro.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11pro.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP805?locale=zh_CN",
+        "SHA256":  "1D6087F961C75132D0151786070F7FDA4C27A1695B39C9228546DA85F7220812",
+        "Bytes":  146655
+    },
+    {
+        "Name":  "iPhone 11 Pro Max",
+        "ProductTypes":  [
+                             "iPhone12,5"
+                         ],
+        "File":  "iPhone-identify-iphone-11pro-max.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11pro-max.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP806?locale=zh_CN",
+        "SHA256":  "64701F43A33CDA5E457B911B01E2F4DCCE406A1DE0A445A44260BE88706F78BE",
+        "Bytes":  141038
+    },
+    {
+        "Name":  "iPhone 11",
+        "ProductTypes":  [
+                             "iPhone12,1"
+                         ],
+        "File":  "iPhone-identify-iphone-11-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/identify-iphone-11-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP804?locale=zh_CN",
+        "SHA256":  "FE1CA1E7D755783C55E68468C043CAFEA42A37646C0BBE7CAFBCEA970BEC5F53",
+        "Bytes":  80213
+    },
+    {
+        "Name":  "iPhone XS",
+        "ProductTypes":  [
+                             "iPhone11,2"
+                         ],
+        "File":  "iPhone-iphone-xs-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xs-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP779?locale=zh_CN",
+        "SHA256":  "FEC62A49942FEB241C925CC27B950F538040B279214FD4A51157295636BE08A2",
+        "Bytes":  324860
+    },
+    {
+        "Name":  "iPhone XS Max",
+        "ProductTypes":  [
+                             "iPhone11,4",
+                             "iPhone11,6"
+                         ],
+        "File":  "iPhone-iphone-xs-max-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xs-max-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP780?locale=zh_CN",
+        "SHA256":  "F4A3BA2FDE33E4B98C9A0606FC4EE7DC9D4FEBAD84E3C126A4A113D44191DD34",
+        "Bytes":  338503
+    },
+    {
+        "Name":  "iPhone XR",
+        "ProductTypes":  [
+                             "iPhone11,8"
+                         ],
+        "File":  "iPhone-identify-iphone-xr-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-xr/identify-iphone-xr-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP781?locale=zh_CN",
+        "SHA256":  "EEB5FA7956E87A80890DE67FB2A43A86525733C3A4F346D75602396AEE3F5661",
+        "Bytes":  100945
+    },
+    {
+        "Name":  "iPhone X",
+        "ProductTypes":  [
+                             "iPhone10,3",
+                             "iPhone10,6"
+                         ],
+        "File":  "iPhone-iphone-x-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-x-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP770?locale=zh_CN",
+        "SHA256":  "DEAA4EA43F23F0D2BD4B4497510388D4A70A0D32E1C8D6984E31491E07AFA19F",
+        "Bytes":  131143
+    },
+    {
+        "Name":  "iPhone 8",
+        "ProductTypes":  [
+                             "iPhone10,1",
+                             "iPhone10,4"
+                         ],
+        "File":  "iPhone-iphone-8-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-8/iphone-8-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP767?locale=zh_CN",
+        "SHA256":  "2BB8189898192A63A2839BC913B64EFE63DC0AA15CC7F3A488BDF1E8F2AC472B",
+        "Bytes":  70269
+    },
+    {
+        "Name":  "iPhone 8 Plus",
+        "ProductTypes":  [
+                             "iPhone10,2",
+                             "iPhone10,5"
+                         ],
+        "File":  "iPhone-iphone-8plus-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-8-plus/iphone-8plus-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP768?locale=zh_CN",
+        "SHA256":  "ADC752117FDF9F205871B4F908F5EFC52077E037CB4095FBC466B971F7D43BCE",
+        "Bytes":  72062
+    },
+    {
+        "Name":  "iPhone 7",
+        "ProductTypes":  [
+                             "iPhone9,1",
+                             "iPhone9,3"
+                         ],
+        "File":  "iPhone-iphone7-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-7/iphone7-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP743?locale=zh_CN",
+        "SHA256":  "7DF869BA3A19E21208B1B2AD3F5F74A42A607467875799B34BF5FB54873ED3DA",
+        "Bytes":  143835
+    },
+    {
+        "Name":  "iPhone 7 Plus",
+        "ProductTypes":  [
+                             "iPhone9,2",
+                             "iPhone9,4"
+                         ],
+        "File":  "iPhone-iphone7plus-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-7-plus/iphone7plus-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP744?locale=zh_CN",
+        "SHA256":  "6308FC72D1756B49A268BC7361243381998DD2620608B4F732A3A1D8F0DF87AA",
+        "Bytes":  144807
+    },
+    {
+        "Name":  "iPhone SE（第 1 代）",
+        "ProductTypes":  [
+                             "iPhone8,4"
+                         ],
+        "File":  "iPhone-iphone-se-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-se/iphone-se-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP738?locale=zh_CN",
+        "SHA256":  "8F8DE661B5F6866CDD1E05C7FED4882458FC48A1E0CD0EC0D2E620B28393F33B",
+        "Bytes":  128552
+    },
+    {
+        "Name":  "iPhone 6s",
+        "ProductTypes":  [
+                             "iPhone8,1"
+                         ],
+        "File":  "iPhone-iphone-6s-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-6s-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP726?locale=zh_CN",
+        "SHA256":  "CF262E41AB066E7D4AD9A736DA59CC43C31290AE7E9AC0D9FBDFFA1CC72EECDE",
+        "Bytes":  138863
+    },
+    {
+        "Name":  "iPhone 6s Plus",
+        "ProductTypes":  [
+                             "iPhone8,2"
+                         ],
+        "File":  "iPhone-iphone-6splus-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-6splus-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP727?locale=zh_CN",
+        "SHA256":  "948CAD8D05AEEBFEDD639DA27093F3C8C2E81D0CDE26448CCD56DFF018A47593",
+        "Bytes":  146417
+    },
+    {
+        "Name":  "iPhone 6",
+        "ProductTypes":  [
+                             "iPhone7,2"
+                         ],
+        "File":  "iPhone-iphone-iphone6-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone6-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP705?locale=zh_CN",
+        "SHA256":  "57DBF2451C589848B16ED3B6E37417E1FB5E2929344E3638F23DB95B4A5EF514",
+        "Bytes":  177142
+    },
+    {
+        "Name":  "iPhone 6 Plus",
+        "ProductTypes":  [
+                             "iPhone7,1"
+                         ],
+        "File":  "iPhone-iphone-iphone6plus-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone6plus-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP706?locale=zh_CN",
+        "SHA256":  "BE0C5D90E6D0AD09B900E46CF5549045A3A1CCAC513E576FC4F8B3751EFE653A",
+        "Bytes":  191944
+    },
+    {
+        "Name":  "iPhone 5s",
+        "ProductTypes":  [
+                             "iPhone6,1",
+                             "iPhone6,2"
+                         ],
+        "File":  "iPhone-iphone-iphone5s-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone5s-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP685?locale=zh_CN",
+        "SHA256":  "35FB150DF9E54FC697FC2850F5876793696B24809DFE1A0042C595A7DA6A1289",
+        "Bytes":  173268
+    },
+    {
+        "Name":  "iPhone 5c",
+        "ProductTypes":  [
+                             "iPhone5,3",
+                             "iPhone5,4"
+                         ],
+        "File":  "iPhone-iphone-iphone5c-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone5c-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP684?locale=zh_CN",
+        "SHA256":  "2847705A72B2EFB905A37E07EDFBCAC0E463FE5642C20D03CEF9B90D331D9A4E",
+        "Bytes":  172694
+    },
+    {
+        "Name":  "iPhone 5",
+        "ProductTypes":  [
+                             "iPhone5,1",
+                             "iPhone5,2"
+                         ],
+        "File":  "iPhone-iphone-iphone5-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone5-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP655?locale=zh_CN",
+        "SHA256":  "778D5D206B851B51E8217FC45D0EA1DAFFC53A6D7371239142DC0D9F5C08121E",
+        "Bytes":  140312
+    },
+    {
+        "Name":  "iPhone 4s",
+        "ProductTypes":  [
+                             "iPhone4,1"
+                         ],
+        "File":  "iPhone-iphone-iphone4s-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone4s-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP643?locale=zh_CN",
+        "SHA256":  "B61FEF8FF5E6AD48317FA5D632481AEE384404DF75B4436179E6956EFC2BF807",
+        "Bytes":  105432
+    },
+    {
+        "Name":  "iPhone 4",
+        "ProductTypes":  [
+                             "iPhone3,1",
+                             "iPhone3,3"
+                         ],
+        "File":  "iPhone-iphone-iphone4-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone4-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP587?locale=zh_CN",
+        "SHA256":  "85B8F1DCEB7F83BF23E8FCE554487B42743AEEED205E4399DCD583BA8ACF7304",
+        "Bytes":  132908
+    },
+    {
+        "Name":  "iPhone 3GS",
+        "ProductTypes":  [
+                             "iPhone2,1"
+                         ],
+        "File":  "iPhone-iphone-iphone3gs-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone3gs-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP565?locale=zh_CN",
+        "SHA256":  "0128315AC8F18BA332C86F3C6F8288309864657593A0F42537D06F97B3ACBC71",
+        "Bytes":  137017
+    },
+    {
+        "Name":  "iPhone 3G",
+        "ProductTypes":  [
+                             "iPhone1,2"
+                         ],
+        "File":  "iPhone-iphone-iphone3g-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone3g-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP495?locale=zh_CN",
+        "SHA256":  "B28F681942681C26DB7DFC4E7F6961CA7F068B0ABEC5313196A45AE905518DF5",
+        "Bytes":  127347
+    },
+    {
+        "Name":  "iPhone",
+        "ProductTypes":  [
+                             "iPhone1,1"
+                         ],
+        "File":  "iPhone-iphone-iphone-original-colors.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/iphone/iphone-iphone-original-colors.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/108044",
+        "Specifications":  "https://support.apple.com/kb/SP2?locale=zh_CN",
+        "SHA256":  "72E3780DDDF42C0CCAD5798043C0151EF36AB577412596082D1604846B985908",
+        "Bytes":  129919
+    },
+    {
+        "Name":  "13 英寸 iPad Pro (M5)",
+        "ProductTypes":  [
+                             "iPad17,3",
+                             "iPad17,4"
+                         ],
+        "File":  "iPad-fall-2025-ipad-pro-m5-13in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/fall-2025-ipad-pro-m5-13in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/125407",
+        "SHA256":  "1F0CFD2DAC4F67E5C36FFBE947F4084AC7CFD9F980A3C30F480BEA9C96F8B89F",
+        "Bytes":  539333
+    },
+    {
+        "Name":  "11 英寸 iPad Pro (M5)",
+        "ProductTypes":  [
+                             "iPad17,1",
+                             "iPad17,2"
+                         ],
+        "File":  "iPad-fall-2025-ipad-pro-m5-11in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/fall-2025-ipad-pro-m5-11in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/125406",
+        "SHA256":  "D81BBC69ECF1EB87C84D26FE6BD2B84366D5002EE77EB840656B90B38F805A30",
+        "Bytes":  467775
+    },
+    {
+        "Name":  "13 英寸 iPad Pro (M4)",
+        "ProductTypes":  [
+                             "iPad16,5",
+                             "iPad16,6"
+                         ],
+        "File":  "iPad-spring-2024-1.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-1.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/119891",
+        "SHA256":  "1F0CFD2DAC4F67E5C36FFBE947F4084AC7CFD9F980A3C30F480BEA9C96F8B89F",
+        "Bytes":  539333
+    },
+    {
+        "Name":  "11 英寸 iPad Pro (M4)",
+        "ProductTypes":  [
+                             "iPad16,3",
+                             "iPad16,4"
+                         ],
+        "File":  "iPad-spring-2024-2.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-2.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/119892",
+        "SHA256":  "D81BBC69ECF1EB87C84D26FE6BD2B84366D5002EE77EB840656B90B38F805A30",
+        "Bytes":  467775
+    },
+    {
+        "Name":  "12.9 英寸 iPad Pro（第 6 代）",
+        "ProductTypes":  [
+                             "iPad14,5",
+                             "iPad14,6"
+                         ],
+        "File":  "iPad-fall-2022-12-9-inch-6gen-ipad-pro.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/fall-2022-12-9-inch-6gen-ipad-pro.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP883?locale=zh_CN",
+        "SHA256":  "CA91704DFA195F35672FFB5929164F2B1C1D83BF469F1A831D3530BC1803E667",
+        "Bytes":  250123
+    },
+    {
+        "Name":  "11 英寸 iPad Pro（第 4 代）",
+        "ProductTypes":  [
+                             "iPad14,3",
+                             "iPad14,4"
+                         ],
+        "File":  "iPad-fall-2022-11-inch-4gen-ipad-pro.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/fall-2022-11-inch-4gen-ipad-pro.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP882?locale=zh_CN",
+        "SHA256":  "0C5B0D8D24AED774BFFA742C073E4D25E831DECF26966FAC4EA74B7BA08A72F5",
+        "Bytes":  648606
+    },
+    {
+        "Name":  "12.9 英寸 iPad Pro（第 5 代）",
+        "ProductTypes":  [
+                             "iPad13,8",
+                             "iPad13,9",
+                             "iPad13,10",
+                             "iPad13,11"
+                         ],
+        "File":  "iPad-2021-ipad-pro-12-9-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/2021-ipad-pro-12-9-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP844?locale=zh_CN",
+        "SHA256":  "24FA4F39451EF731001971F9B9CED6104349A3D02EBEA5709FFEF6FBA9B6B1BC",
+        "Bytes":  1251138
+    },
+    {
+        "Name":  "11 英寸 iPad Pro（第 3 代）",
+        "ProductTypes":  [
+                             "iPad13,4",
+                             "iPad13,5",
+                             "iPad13,6",
+                             "iPad13,7"
+                         ],
+        "File":  "iPad-2021-ipad-pro-11-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/2021-ipad-pro-11-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP843?locale=zh_CN",
+        "SHA256":  "B4602D4D074FE484C196DFB8F5A6935E751AFEAE9C9380932500384FC7F10860",
+        "Bytes":  1120158
+    },
+    {
+        "Name":  "12.9 英寸 iPad Pro（第 4 代）",
+        "ProductTypes":  [
+                             "iPad8,11",
+                             "iPad8,12"
+                         ],
+        "File":  "iPad-ios13-4-ipad-pro-4gen-12-9-in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios13-4-ipad-pro-4gen-12-9-in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP815?locale=zh_CN",
+        "SHA256":  "5EE4260E0689B124956E22BC6BCA88DAFD23AB8447DF762E741A6DBCFA0DD4A8",
+        "Bytes":  1456221
+    },
+    {
+        "Name":  "11 英寸 iPad Pro（第 2 代）",
+        "ProductTypes":  [
+                             "iPad8,9",
+                             "iPad8,10"
+                         ],
+        "File":  "iPad-ios13-4-ipad-pro-4gen-11-in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios13-4-ipad-pro-4gen-11-in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP814?locale=zh_CN",
+        "SHA256":  "3BEA25D5CEC3BBC394B47150AED313C7F7189D20C3E8BA296987FE1F024AD4F8",
+        "Bytes":  1130947
+    },
+    {
+        "Name":  "12.9 英寸 iPad Pro（第 3 代）",
+        "ProductTypes":  [
+                             "iPad8,5",
+                             "iPad8,6",
+                             "iPad8,7",
+                             "iPad8,8"
+                         ],
+        "File":  "iPad-ios12-ipad-pro-12-9-in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios12-ipad-pro-12-9-in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP785?locale=zh_CN",
+        "SHA256":  "FC060E95FDD5DBD16932D14EFC294B05D5346FE9C83B25AC096A909718DA3ABB",
+        "Bytes":  699143
+    },
+    {
+        "Name":  "11 英寸 iPad Pro",
+        "ProductTypes":  [
+                             "iPad8,1",
+                             "iPad8,2",
+                             "iPad8,3",
+                             "iPad8,4"
+                         ],
+        "File":  "iPad-ios12-ipad-pro-11-in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios12-ipad-pro-11-in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP784?locale=zh_CN",
+        "SHA256":  "3A458F63042AD3473EC3ED5D023B86F4E382F38A66221B1BE4B2E510D009381E",
+        "Bytes":  689076
+    },
+    {
+        "Name":  "12.9 英寸 iPad Pro（第 2 代）",
+        "ProductTypes":  [
+                             "iPad7,1",
+                             "iPad7,2"
+                         ],
+        "File":  "iPad-ios11-ipad-pro-12-in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-ipad-pro-12-in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP761?locale=zh_CN",
+        "SHA256":  "2366AFAB26E3D050CDBFEF5C621E322B76AD146E23F0C1DF7FA92FB5EAED742A",
+        "Bytes":  1074150
+    },
+    {
+        "Name":  "iPad Pro（10.5 英寸）",
+        "ProductTypes":  [
+                             "iPad7,3",
+                             "iPad7,4"
+                         ],
+        "File":  "iPad-ios11-ipad-pro-10-in.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-ipad-pro-10-in.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP762?locale=zh_CN",
+        "SHA256":  "CF06AB3DE0E3E10F6FE8F768CD85CF4ACE15219A0B3A7B273BB0963635ED43D7",
+        "Bytes":  848407
+    },
+    {
+        "Name":  "iPad Pro（9.7 英寸）",
+        "ProductTypes":  [
+                             "iPad6,3",
+                             "iPad6,4"
+                         ],
+        "File":  "iPad-identify-ipad-pro-9-7.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-pro-9-7.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP739?locale=zh_CN",
+        "SHA256":  "6C58079A945EF8A31EF3D0AC7FED8C2F73FDA8DFAB7B6CB99145C4A413EF5E95",
+        "Bytes":  935470
+    },
+    {
+        "Name":  "iPad Pro（12.9 英寸）",
+        "ProductTypes":  [
+                             "iPad6,7",
+                             "iPad6,8"
+                         ],
+        "File":  "iPad-identify-ipad-pro.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-pro.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP723?locale=zh_CN",
+        "SHA256":  "4DD1943D979B9236728ECF19C7596B7FD9E34B7C4A6AB702FFFC8D379344669A",
+        "Bytes":  1433982
+    },
+    {
+        "Name":  "13 英寸 iPad Air (M4)",
+        "ProductTypes":  [
+                             "iPad16,10",
+                             "iPad16,11"
+                         ],
+        "File":  "iPad-spring-2026-ipad-air-13.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2026-ipad-air-13.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/126472",
+        "SHA256":  "F74A90D77E046EF505786F8DA3D1CB4463C4848C1A9BEF408DCA9082DD0DDDC6",
+        "Bytes":  1181669
+    },
+    {
+        "Name":  "11 英寸 iPad Air (M4)",
+        "ProductTypes":  [
+                             "iPad16,8",
+                             "iPad16,9"
+                         ],
+        "File":  "iPad-spring-2026-ipad-air-11.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2026-ipad-air-11.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/126471",
+        "SHA256":  "3F2D1A6424CBD01B8B5690B2E98A34A1DAA393194EDE1616121500A67E4A371F",
+        "Bytes":  786581
+    },
+    {
+        "Name":  "13 英寸 iPad Air (M3)",
+        "ProductTypes":  [
+                             "iPad15,5",
+                             "iPad15,6"
+                         ],
+        "File":  "iPad-spring-2025-ipad-air-13.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2025-ipad-air-13.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/122242",
+        "SHA256":  "F74A90D77E046EF505786F8DA3D1CB4463C4848C1A9BEF408DCA9082DD0DDDC6",
+        "Bytes":  1181669
+    },
+    {
+        "Name":  "11 英寸 iPad Air (M3)",
+        "ProductTypes":  [
+                             "iPad15,3",
+                             "iPad15,4"
+                         ],
+        "File":  "iPad-spring-2025-ipad-air-11.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2025-ipad-air-11.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/122241",
+        "SHA256":  "3F2D1A6424CBD01B8B5690B2E98A34A1DAA393194EDE1616121500A67E4A371F",
+        "Bytes":  786581
+    },
+    {
+        "Name":  "13 英寸 iPad Air (M2)",
+        "ProductTypes":  [
+                             "iPad14,10",
+                             "iPad14,11"
+                         ],
+        "File":  "iPad-spring-2024-3.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-3.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/119893",
+        "SHA256":  "F74A90D77E046EF505786F8DA3D1CB4463C4848C1A9BEF408DCA9082DD0DDDC6",
+        "Bytes":  1181669
+    },
+    {
+        "Name":  "11 英寸 iPad Air (M2)",
+        "ProductTypes":  [
+                             "iPad14,8",
+                             "iPad14,9"
+                         ],
+        "File":  "iPad-spring-2024-4.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2024-4.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/119894",
+        "SHA256":  "3F2D1A6424CBD01B8B5690B2E98A34A1DAA393194EDE1616121500A67E4A371F",
+        "Bytes":  786581
+    },
+    {
+        "Name":  "iPad Air（第 5 代）",
+        "ProductTypes":  [
+                             "iPad13,16",
+                             "iPad13,17"
+                         ],
+        "File":  "iPad-ipad-air-5th-gen-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-air-5th-gen-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP866?locale=zh_CN",
+        "SHA256":  "8353C46649D0B70E93D64DE137A9CE3495B7542C1EE751BF563A664B0ABB10BF",
+        "Bytes":  247736
+    },
+    {
+        "Name":  "iPad Air（第 4 代）",
+        "ProductTypes":  [
+                             "iPad13,1",
+                             "iPad13,2"
+                         ],
+        "File":  "iPad-ipad-air-4th-gen-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-air-4th-gen-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP828?locale=zh_CN",
+        "SHA256":  "2B6C6BA8874E42841B9682E033BAD41779D3F476AFF9F14843F9D6500BC9FB8A",
+        "Bytes":  563323
+    },
+    {
+        "Name":  "iPad Air（第 3 代）",
+        "ProductTypes":  [
+                             "iPad11,3",
+                             "iPad11,4"
+                         ],
+        "File":  "iPad-ipad-air-3gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-air-3gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP787?locale=zh_CN",
+        "SHA256":  "A6FD8081B6B6DBBCDD03241C54B5E03472BB7925F3700AB0D0706E5339408029",
+        "Bytes":  869771
+    },
+    {
+        "Name":  "iPad Air 2",
+        "ProductTypes":  [
+                             "iPad5,3",
+                             "iPad5,4"
+                         ],
+        "File":  "iPad-identify-ipad-air2.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-air2.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP708?locale=zh_CN",
+        "SHA256":  "62B69B85F294F6E3E6CCC6579D46AED2FF89E7124E9B030108AF92B14C047B49",
+        "Bytes":  822158
+    },
+    {
+        "Name":  "iPad Air",
+        "ProductTypes":  [
+                             "iPad4,1",
+                             "iPad4,2",
+                             "iPad4,3"
+                         ],
+        "File":  "iPad-identify-ipad-air.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-air.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP692?locale=zh_CN",
+        "SHA256":  "627E988FD2348E0D7CAE9D5D3659A22AD9BC68E113B781BDE6FD0CB7425C186C",
+        "Bytes":  805184
+    },
+    {
+        "Name":  "iPad mini (A20 Pro)",
+        "ProductTypes":  [
+                             "iPad19,1",
+                             "iPad19,2"
+                         ],
+        "File":  "iPad-ipad-mini-2026-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-mini/ipad-mini-2026-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/149482",
+        "SHA256":  "512E04CF54EBE1D1BF12229743CDCDFDA3C35B0ABA8DB9DF7D0C86274C026E44",
+        "Bytes":  552869
+    },
+    {
+        "Name":  "iPad mini (A17 Pro)",
+        "ProductTypes":  [
+                             "iPad16,1",
+                             "iPad16,2"
+                         ],
+        "File":  "iPad-ipad-mini-2024-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad-mini/ipad-mini-2024-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/121456",
+        "SHA256":  "426A8484F6D1A3D58707C337FE20CCC7A90AB0FFB2C83B12D441D6D2E9EF5B09",
+        "Bytes":  2700319
+    },
+    {
+        "Name":  "iPad mini（第 6 代）",
+        "ProductTypes":  [
+                             "iPad14,1",
+                             "iPad14,2"
+                         ],
+        "File":  "iPad-ipad-mini-2021-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-mini-2021-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP850?locale=zh_CN",
+        "SHA256":  "D26AE262891E427FDADB057134A7E08126AFBDA84D543FA7A7ACB8BA145659C1",
+        "Bytes":  260347
+    },
+    {
+        "Name":  "iPad mini（第 5 代）",
+        "ProductTypes":  [
+                             "iPad11,1",
+                             "iPad11,2"
+                         ],
+        "File":  "iPad-ipad-mini-5gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-mini-5gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP788?locale=zh_CN",
+        "SHA256":  "2FF07B9612E7EB427476A77703D5F02013F19DFECBE883279509B15DC9B3E212",
+        "Bytes":  579304
+    },
+    {
+        "Name":  "iPad mini 4",
+        "ProductTypes":  [
+                             "iPad5,1",
+                             "iPad5,2"
+                         ],
+        "File":  "iPad-identify-ipad-mini4.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini4.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP725?locale=zh_CN",
+        "SHA256":  "42CE991E3DC8F5849214CC8CE77CBC41AA1BD0653F06B3E175CFA807BF0E6E72",
+        "Bytes":  593879
+    },
+    {
+        "Name":  "iPad mini 3",
+        "ProductTypes":  [
+                             "iPad4,7",
+                             "iPad4,8",
+                             "iPad4,9"
+                         ],
+        "File":  "iPad-identify-ipad-mini3.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini3.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP709?locale=zh_CN",
+        "SHA256":  "2403F5CD54D1AFD012B8A886D13D18A306443EBD3169B84DDBDD234C97D4D3EC",
+        "Bytes":  616522
+    },
+    {
+        "Name":  "iPad mini 2",
+        "ProductTypes":  [
+                             "iPad4,4",
+                             "iPad4,5",
+                             "iPad4,6"
+                         ],
+        "File":  "iPad-identify-ipad-mini2.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini2.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP693?locale=zh_CN",
+        "SHA256":  "4B65AEE32A84F3F1232033583034DE2BA89C6C40CEC65ABD805426DBFB85ADD0",
+        "Bytes":  692652
+    },
+    {
+        "Name":  "iPad mini",
+        "ProductTypes":  [
+                             "iPad2,5",
+                             "iPad2,6",
+                             "iPad2,7"
+                         ],
+        "File":  "iPad-identify-ipad-mini.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-mini.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP661?locale=zh_CN",
+        "SHA256":  "3EA4B9D2AC7CE4B89C6E044981C44294705FD83764915193AE5F188F6D85268F",
+        "Bytes":  412817
+    },
+    {
+        "Name":  "iPad (A16)",
+        "ProductTypes":  [
+                             "iPad15,7",
+                             "iPad15,8"
+                         ],
+        "File":  "iPad-spring-2025-ipad.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/spring-2025-ipad.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/122240",
+        "SHA256":  "7E7D367051E95DDA22CA68F1FC1AFD8B4F5F29451D962E30D07FC3BD1A8464F2",
+        "Bytes":  367996
+    },
+    {
+        "Name":  "iPad（第 10 代）",
+        "ProductTypes":  [
+                             "iPad13,18",
+                             "iPad13,19"
+                         ],
+        "File":  "iPad-fall-2022-10-gen-ipad.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/fall-2022-10-gen-ipad.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP884?locale=zh_CN",
+        "SHA256":  "0DDB7C4EFAAD9EDF45E7DDCEFCE681E3397A6A0809FE589E3D992C1C8EBB1E4B",
+        "Bytes":  368735
+    },
+    {
+        "Name":  "iPad（第 9 代）",
+        "ProductTypes":  [
+                             "iPad12,1",
+                             "iPad12,2"
+                         ],
+        "File":  "iPad-ipad-2021-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-2021-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP849?locale=zh_CN",
+        "SHA256":  "276F66F511773A6D79CBDC194489BCEA0BC22F078EC355E251EAC4B8DA7DA83F",
+        "Bytes":  401577
+    },
+    {
+        "Name":  "iPad（第 8 代）",
+        "ProductTypes":  [
+                             "iPad11,6",
+                             "iPad11,7"
+                         ],
+        "File":  "iPad-ipad-8th-gen-colors.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-8th-gen-colors.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP822?locale=zh_CN",
+        "SHA256":  "2D98F9EB497B9085D27543DF188A14483CDD80492935EDE9CB680B1F21413C13",
+        "Bytes":  527579
+    },
+    {
+        "Name":  "iPad（第 7 代）",
+        "ProductTypes":  [
+                             "iPad7,11",
+                             "iPad7,12"
+                         ],
+        "File":  "iPad-ipad-7th-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ipad-7th-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP807?locale=zh_CN",
+        "SHA256":  "97F1916C1059258B9DC36D4C071990B03B752D65E491EE23418F1A25F53FB75C",
+        "Bytes":  681573
+    },
+    {
+        "Name":  "iPad（第 6 代）",
+        "ProductTypes":  [
+                             "iPad7,5",
+                             "iPad7,6"
+                         ],
+        "File":  "iPad-ios11-3-ipad-9-7-in-2018.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-3-ipad-9-7-in-2018.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP774?locale=zh_CN",
+        "SHA256":  "3DAD1B76DBF1DA7C8366CFC9C67E33807171BD7EE7FB9CF505CA07BC1F3E0F32",
+        "Bytes":  820606
+    },
+    {
+        "Name":  "iPad（第 5 代）",
+        "ProductTypes":  [
+                             "iPad6,11",
+                             "iPad6,12"
+                         ],
+        "File":  "iPad-ios11-ipad-5gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/ios11-ipad-5gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP751?locale=zh_CN",
+        "SHA256":  "0629728712CCAA955D7F99CDC983837D7BD88A6D0D0FA4C1A7C70CF76F1EFB16",
+        "Bytes":  755136
+    },
+    {
+        "Name":  "iPad（第 4 代）",
+        "ProductTypes":  [
+                             "iPad3,4",
+                             "iPad3,5",
+                             "iPad3,6"
+                         ],
+        "File":  "iPad-identify-ipad-4gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-4gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP662?locale=zh_CN",
+        "SHA256":  "E38591FE5704BDA9D2F41DD3911CFA1F510D10C9C8BA1DD896DB09CDF4F458C6",
+        "Bytes":  483456
+    },
+    {
+        "Name":  "iPad（第 3 代）",
+        "ProductTypes":  [
+                             "iPad3,1",
+                             "iPad3,2",
+                             "iPad3,3"
+                         ],
+        "File":  "iPad-identify-ipad-3gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-3gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP647?locale=zh_CN",
+        "SHA256":  "1B9C128C231E7C48A3EC287D47A9B290E4F990BC3A2359911A311A5A127C2023",
+        "Bytes":  539974
+    },
+    {
+        "Name":  "iPad 2",
+        "ProductTypes":  [
+                             "iPad2,3",
+                             "iPad2,1",
+                             "iPad2,2"
+                         ],
+        "File":  "iPad-identify-ipad-2gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad-2gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/sp622?locale=zh_CN",
+        "SHA256":  "AF42AFA7EAC557AE1A33663E1CE641EEB7C54394AD90D6CA372C4004AEDB42E8",
+        "Bytes":  848216
+    },
+    {
+        "Name":  "iPad",
+        "ProductTypes":  [
+                             "iPad1,1"
+                         ],
+        "File":  "iPad-identify-ipad.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipad/ipad/identify-ipad.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/108043",
+        "Specifications":  "https://support.apple.com/kb/SP580?locale=zh_CN",
+        "SHA256":  "8812630441DEDB504C1042E75D3E5EDEA819A346E6398F4C815FD6B963016660",
+        "Bytes":  983580
+    },
+    {
+        "Name":  "iPod touch（第 7 代）",
+        "ProductTypes":  [
+                             "iPod9,1"
+                         ],
+        "File":  "iPod-ipod-touch-7th-gen.jpg",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-7th-gen.jpg",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "8BE0FD64BED4DFCCEF2C6850C7BE82A64500FC128BA19F7AC74011B2926237D0",
+        "Bytes":  169133
+    },
+    {
+        "Name":  "iPod touch（第 6 代）",
+        "ProductTypes":  [
+                             "iPod7,1"
+                         ],
+        "File":  "iPod-ipod-touch-6th-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-6th-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "9521E9D0FCC16C6A988572988D1FCF7326AC0F5A9AD356BB27F03127DE876970",
+        "Bytes":  900298
+    },
+    {
+        "Name":  "iPod touch（第 5 代）",
+        "ProductTypes":  [
+                             "iPod5,1"
+                         ],
+        "File":  "iPod-ipod-touch-5th-gen-second-release.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-5th-gen-second-release.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "0AE845A45353AAC3347CEAB5994DF4655C02955916D6DB494633EAE42CCE9CED",
+        "Bytes":  1383219
+    },
+    {
+        "Name":  "iPod touch（第 5 代，16 GB，2013 年中）",
+        "ProductTypes":  [
+                             "iPod5,1"
+                         ],
+        "File":  "iPod-ipod-touch-5th-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-5th-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "38DAB7F004D0CA0FAB66132F1F30BAC1B07CA68E1A57BC549C947B7E46EC70DF",
+        "Bytes":  565315
+    },
+    {
+        "Name":  "iPod touch（第 4 代）",
+        "ProductTypes":  [
+                             "iPod4,1"
+                         ],
+        "File":  "iPod-ipod-touch-4th-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-4th-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "E25B9905AECC0BB97836BF6DABB38C73E4F2A721C10D965F83309EE043074CF2",
+        "Bytes":  291546
+    },
+    {
+        "Name":  "iPod touch（第 3 代）",
+        "ProductTypes":  [
+                             "iPod3,1"
+                         ],
+        "File":  "iPod-ipod-touch-3rd-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-3rd-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "C9FD5091EF6C9F1CA0227C9A8B7C22B6F199BC641820787ACF618C973ACE05A5",
+        "Bytes":  154573
+    },
+    {
+        "Name":  "iPod touch（第 2 代）",
+        "ProductTypes":  [
+                             "iPod2,1"
+                         ],
+        "File":  "iPod-ipod-touch-2nd-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-2nd-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "6E75AEE5BD3CC97D313AF3BB9D5C8A17317603EA1BD36FC730892D72764DD624",
+        "Bytes":  455194
+    },
+    {
+        "Name":  "iPod touch",
+        "ProductTypes":  [
+                             "iPod1,1"
+                         ],
+        "File":  "iPod-ipod-touch-1st-gen.png",
+        "ImageUrl":  "https://cdsassets.apple.com/live/7WUAS350/images/ipod/ipod-touch/ipod-touch-1st-gen.png",
+        "SourcePage":  "https://support.apple.com/zh-cn/103823",
+        "Specifications":  "",
+        "SHA256":  "38FA0818BDEFBF1E616D38F010DADDD2564EFAD3766E1F6AF4C9CAA73ABC494F",
+        "Bytes":  421264
+    }
+]

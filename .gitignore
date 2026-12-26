@@ -1,0 +1,26 @@
+# .NET
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+dist/
+artifacts/
+*.user
+*.suo
+*.pdb
+*.nupkg
+*.binlog
+*.msi
+
+# 第三方 ADB 工具（随安装包分发，不入库）
+**/Native/Android/adb.exe
+**/Native/Android/AdbWinApi.dll
+**/Native/Android/AdbWinUsbApi.dll
+
+# IDE / OS
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

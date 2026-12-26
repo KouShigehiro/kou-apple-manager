@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KouAppleManager.Tests/KouAppleManager.Tests.csproj" />
+  <Project Path="KouAppleManager/KouAppleManager.csproj" />
+</Solution>
